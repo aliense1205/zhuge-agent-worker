@@ -1,0 +1,8 @@
+confluent-kafka
+openai
+python-dotenv
+fastapi
+uvicorn
+pydantic
+websockets
+google-genai

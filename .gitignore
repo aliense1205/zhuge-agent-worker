@@ -1,0 +1,11 @@
+# 完整指令：创建或修改 .gitignore
+# 在项目根目录执行
+cat << EOF > .gitignore
+# 忽略敏感信息文件
+.env
+
+# 忽略 Python 缓存和日志
+__pycache__/
+*.pyc
+*.log
+EOF

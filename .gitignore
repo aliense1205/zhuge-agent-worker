@@ -8,4 +8,13 @@ cat << EOF > .gitignore
 __pycache__/
 *.pyc
 *.log
-EOF
+EOFvenv_312/
+venv/
+__pycache__/
+.DS_Store
+.streamlit/
+venv_312/
+venv/
+__pycache__/
+.DS_Store
+.streamlit/
